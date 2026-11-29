@@ -2,7 +2,7 @@
 
 I'm a first-year **Computer Science** student at the **University of Waterloo** who has a passion for building, community, and culture.
 
-🌐 **Website:** [graceshen-dev.github.io](https://graceshen-dev.github.io)  (more to be added soon...)
+🌐 **Website:** [graceshen-dev.github.io](https://graceshen-dev.github.io)  (more to be added soon...!)
 
 💼 **Looking for:** Summer 2027 co-op roles in software engineering / product  
 
@@ -26,14 +26,6 @@ I'm a first-year **Computer Science** student at the **University of Waterloo** 
 - 🧑‍🏫 Previously a **Coding Instructor** at Code Ninjas, teaching kids to code
 - 🏛️ Previously a **Student Senator** for the Halton District School Board
 - 💚 600+ hours of community service, including four years with The New Mentality Halton
-
----
-
-## ⚡ Communities
-
-- Girls Who Code Summer Immersion Program + Self-Paced Program 2023 & 2024
-- Women in Computer Science @ UWaterloo
-- Kode With Klossy 2025
 
 ---
 

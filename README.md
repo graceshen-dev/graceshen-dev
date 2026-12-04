@@ -2,7 +2,7 @@
 
 I'm a first-year **Computer Science** student at the **University of Waterloo** who has a passion for building, community, and culture.
 
-🌐 **Website:** [graceshen-dev.github.io](https://graceshen-dev.github.io)  (more to be added soon...!)
+🌐 **Website:** [graceshen-dev.github.io](https://graceshen-dev.github.io)
 
 💼 **Looking for:** Summer 2027 co-op roles in software engineering / product  
 
